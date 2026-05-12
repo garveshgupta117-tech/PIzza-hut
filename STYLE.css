@@ -1,0 +1,29 @@
+
+.img img{
+    width: 350px;
+    
+}
+.img {
+    transition: 0.3s;
+}
+
+.img:hover {
+    transform: scale(1.1);
+}
+.h2{
+    font-family: "Times New Roman", serif;
+    margin-left: 20px;
+    
+}
+.zero{
+    margin-left: 20px;
+}
+.button{
+     margin-left: 26px;
+}
+
+.progress{
+    height: 50px;
+}
+
+
